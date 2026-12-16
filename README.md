@@ -42,5 +42,3 @@ Control de versiones: Git y GitHub.
 Desarrollar una aplicación en Java que permita gestionar y controlar las operaciones de venta de un negocio, facilitando el registro de productos, clientes, ventas e inventario mediante una herramienta organizada y fácil de utilizar.
 tiene menú contextual
 
-
-tienes menú contextual
