@@ -1,4 +1,6 @@
 # sistemadeventasinfo
+
+
 Sistema de Ventas desarrollado en Java para administrar productos, clientes, ventas e inventario.
 Descripción del proyecto
 El Sistema de Ventas es una aplicación desarrollada en Java, cuyo propósito es facilitar la administración de un negocio mediante el registro y control de productos, clientes, ventas e inventario. Su finalidad es optimizar los procesos comerciales y mantener la información organizada.
@@ -37,6 +39,7 @@ Entorno de desarrollo: Por definir.
 Base de datos: Por definir.
 Control de versiones: Git y GitHub.
 4. Diagrama de flujo de la aplicación
+<img width="1199" height="1312" alt="73cae08e-d406-43ff-86cf-22e3df9bb717" src="https://github.com/user-attachments/assets/67a9d94a-773e-4de2-a51f-1103309bc103" />
 
 5. Objetivo del proyecto
 Desarrollar una aplicación en Java que permita gestionar y controlar las operaciones de venta de un negocio, facilitando el registro de productos, clientes, ventas e inventario mediante una herramienta organizada y fácil de utilizar.
